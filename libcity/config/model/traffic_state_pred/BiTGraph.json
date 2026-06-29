@@ -1,0 +1,31 @@
+{
+  "kernel_set": [2, 3, 4, 5],
+  "num_layers": 2,
+  "gcn_depth": 2,
+  "dropout": 0.3,
+  "subgraph_size": 5,
+  "node_dim": 40,
+  "dilation_exponential": 1,
+  "conv_channels": 32,
+  "residual_channels": 32,
+  "skip_channels": 64,
+  "end_channels": 128,
+  "propalpha": 0.05,
+  "tanhalpha": 3,
+
+  "scaler": "standard",
+  "load_external": false,
+  "normal_external": false,
+  "ext_scaler": "none",
+  "add_time_in_day": false,
+  "add_day_in_week": false,
+
+  "max_epoch": 100,
+  "learner": "adam",
+  "learning_rate": 0.001,
+  "lr_decay": false,
+  "clip_grad_norm": true,
+  "max_grad_norm": 5,
+  "use_early_stop": true,
+  "patience": 15
+}

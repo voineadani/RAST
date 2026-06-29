@@ -1,0 +1,6 @@
+{
+  "use_mask": true,
+  "mask_embedding_dim": 8,
+  "recon_weight": 0.5,
+  "use_spatial": false
+}

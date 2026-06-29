@@ -1,0 +1,23 @@
+/.vscode
+/raw_data/*
+/visualized_data/*
+/libcity/tmp/*
+/libcity/cache/*
+/libcity/__pycache__
+/libcity/*/__pycache__
+/libcity/data/dataset/__pycache__
+/.idea
+/libcity/log/*
+/libcity/model/*/__pycache__
+/libcity/data/dataset/*/__pycache__
+
+# --- RAST release: experiment logs and generated outputs (not part of the code release) ---
+/*.log
+/__pycache__/
+/*.xlsx
+/aug_baseline_comparison.*
+/mae_degradation_mean_std.*
+/train_seed_clean_mae.csv
+/train_seed_sb_degradation.csv
+/train_seed_variance.md
+/results_missing_data.md

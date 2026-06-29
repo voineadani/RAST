@@ -1,0 +1,6 @@
+{
+  "aug_prob": 0.5,
+  "aug_rates": [0.1, 0.2, 0.4],
+  "aug_block_ratio": 0.5,
+  "aug_min_block": 2
+}
